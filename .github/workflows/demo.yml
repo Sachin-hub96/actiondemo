@@ -1,0 +1,15 @@
+name: action replay
+
+on:
+  schedule:
+    # Runs at 12:00 UTC (noon) every day
+    - cron: "0 12 * * *"
+  workflow_dispatch: # Allows manual triggering
+
+jobs:
+  collect-iss-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 24f1002726@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
